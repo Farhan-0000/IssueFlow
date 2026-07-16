@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Server
+server/log/
+server/tmp/
+server/dump.rdb
+server/storage/
+server/.byebug_history
+server/config/master.key
+server/public/assets/
+server/.bundle/
+server/vendor/bundle/
+
+# Client
+client/dist/
+client/build/

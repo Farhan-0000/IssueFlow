@@ -1,0 +1,26 @@
+# Rails
+log/*
+tmp/*
+storage/*
+public/assets/
+public/packs/
+.bundle/
+vendor/bundle/
+spec/examples.txt
+
+# Environment & credentials
+.env
+.env.local
+.env.production
+config/master.key
+
+# IDE
+.byebug_history
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
